@@ -1,6 +1,6 @@
 // 更新するときは必ずこの VERSION を上げてからアップロードする。
 // 上げ忘れると、端末に古い画面がキャッシュされたままになる。
-const VERSION = 'flashcards-v35';
+const VERSION = 'flashcards-v36';
 
 const ASSETS = [
   "./",
@@ -11,7 +11,8 @@ const ASSETS = [
   "./phonics.html",
   "./repeat.html",
   "./speak.html",
-  "./lock.js?v=v35",
+  "./talk.html",
+  "./lock.js?v=v36",
   "./lock.js",
   "./apple-touch-icon.png",
   "./icon-192.png",
